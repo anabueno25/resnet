@@ -1,0 +1,9 @@
+/.venv/
+/.config/
+/__pycache__/
+/treino/
+/dataset/
+/runs/
+/avistamentos/
+/execucao.log
+/execucao_60.log
